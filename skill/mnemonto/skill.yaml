@@ -1,0 +1,5 @@
+name: "mnemonto"
+title: "Mnemonto — Personal Ontology System on Muse"
+description: "Build and run a personal ontology system on Muse: stand up the Kernel (event ledger, entity registry, channel registry), grow the work, life and learning ontologies, and operate the daily in/out loop. Use when the user wants to set up Mnemonto, register or add a channel, align entities across channels, or run the follow-up rhythm."
+category: "Work and knowledge"
+include_in_prompt: false
